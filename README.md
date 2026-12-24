@@ -151,8 +151,10 @@ combinations of the four inputs.
 ``` text
 Controller/
 ├── README.md
+├── counter.v
 ├── practice-data.csv
 └── data-dictionary.csv
+
 ```
 
 The Verilog source code is included in this README. If saved separately,
