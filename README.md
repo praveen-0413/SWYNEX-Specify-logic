@@ -153,7 +153,8 @@ Controller/
 ├── README.md
 ├── counter.v
 ├── practice-data.csv
-└── data-dictionary.csv
+├── data-dictionary.csv
+└── counter_tb.v
 
 ```
 
